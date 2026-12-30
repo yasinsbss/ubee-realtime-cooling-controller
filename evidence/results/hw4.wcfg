@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_cooling_sv_432999467 " />
+            <top_module name="glbl" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="2,660,749,997 ps"></ZoomStartTime>
+      <ZoomEndTime time="2,660,750,001 ps"></ZoomEndTime>
+      <Cursor1Time time="2,660,750,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="155"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="51" />
+   <wvobject fp_name="/tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/emergency" type="logic">
+      <obj_property name="ElementShortName">emergency</obj_property>
+      <obj_property name="ObjectShortName">emergency</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/heat" type="array">
+      <obj_property name="ElementShortName">heat[2:0]</obj_property>
+      <obj_property name="ObjectShortName">heat[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/stress" type="array">
+      <obj_property name="ElementShortName">stress[1:0]</obj_property>
+      <obj_property name="ObjectShortName">stress[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/pwm" type="logic">
+      <obj_property name="ElementShortName">pwm</obj_property>
+      <obj_property name="ObjectShortName">pwm</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/tx" type="logic">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/safe" type="logic">
+      <obj_property name="ElementShortName">safe</obj_property>
+      <obj_property name="ObjectShortName">safe</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/logfd" type="array">
+      <obj_property name="ElementShortName">logfd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">logfd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/statfd" type="array">
+      <obj_property name="ElementShortName">statfd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">statfd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/uartfd" type="array">
+      <obj_property name="ElementShortName">uartfd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">uartfd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/scenario" type="array">
+      <obj_property name="ElementShortName">scenario[31:0]</obj_property>
+      <obj_property name="ObjectShortName">scenario[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/j" type="array">
+      <obj_property name="ElementShortName">j[31:0]</obj_property>
+      <obj_property name="ObjectShortName">j[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/released" type="array">
+      <obj_property name="ElementShortName">released[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">released[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/jobs" type="array">
+      <obj_property name="ElementShortName">jobs[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">jobs[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/frames" type="array">
+      <obj_property name="ElementShortName">frames[31:0]</obj_property>
+      <obj_property name="ObjectShortName">frames[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/acks" type="array">
+      <obj_property name="ElementShortName">acks[31:0]</obj_property>
+      <obj_property name="ObjectShortName">acks[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/peak" type="array">
+      <obj_property name="ElementShortName">peak[31:0]</obj_property>
+      <obj_property name="ObjectShortName">peak[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/highs" type="array">
+      <obj_property name="ElementShortName">highs[31:0]</obj_property>
+      <obj_property name="ObjectShortName">highs[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/bitpos" type="array">
+      <obj_property name="ElementShortName">bitpos[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bitpos[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/subclk" type="array">
+      <obj_property name="ElementShortName">subclk[31:0]</obj_property>
+      <obj_property name="ObjectShortName">subclk[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/expected" type="array">
+      <obj_property name="ElementShortName">expected[23:0]</obj_property>
+      <obj_property name="ObjectShortName">expected[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/decoded" type="array">
+      <obj_property name="ElementShortName">decoded[23:0]</obj_property>
+      <obj_property name="ObjectShortName">decoded[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/prev_duty" type="array">
+      <obj_property name="ElementShortName">prev_duty[7:0]</obj_property>
+      <obj_property name="ObjectShortName">prev_duty[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/stable_pwm" type="logic">
+      <obj_property name="ElementShortName">stable_pwm</obj_property>
+      <obj_property name="ObjectShortName">stable_pwm</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/edge_time" type="array">
+      <obj_property name="ElementShortName">edge_time[63:0]</obj_property>
+      <obj_property name="ObjectShortName">edge_time[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/scenario" type="array">
+      <obj_property name="ElementShortName">scenario[31:0]</obj_property>
+      <obj_property name="ObjectShortName">scenario[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/heat" type="array">
+      <obj_property name="ElementShortName">heat[2:0]</obj_property>
+      <obj_property name="ObjectShortName">heat[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/stress" type="array">
+      <obj_property name="ElementShortName">stress[1:0]</obj_property>
+      <obj_property name="ObjectShortName">stress[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/emergency" type="logic">
+      <obj_property name="ElementShortName">emergency</obj_property>
+      <obj_property name="ObjectShortName">emergency</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/tick" type="array">
+      <obj_property name="ElementShortName">tick[31:0]</obj_property>
+      <obj_property name="ObjectShortName">tick[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/due" type="array">
+      <obj_property name="ElementShortName">due[3:0]</obj_property>
+      <obj_property name="ObjectShortName">due[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/pending" type="array">
+      <obj_property name="ElementShortName">pending[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pending[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/done" type="array">
+      <obj_property name="ElementShortName">done[3:0]</obj_property>
+      <obj_property name="ObjectShortName">done[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/expired" type="array">
+      <obj_property name="ElementShortName">expired[3:0]</obj_property>
+      <obj_property name="ObjectShortName">expired[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/miss" type="array">
+      <obj_property name="ElementShortName">miss[3:0]</obj_property>
+      <obj_property name="ObjectShortName">miss[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/temp" type="array">
+      <obj_property name="ElementShortName">temp[7:0]</obj_property>
+      <obj_property name="ObjectShortName">temp[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/sample_temp" type="array">
+      <obj_property name="ElementShortName">sample_temp[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_temp[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/duty" type="array">
+      <obj_property name="ElementShortName">duty[7:0]</obj_property>
+      <obj_property name="ObjectShortName">duty[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/pwm" type="logic">
+      <obj_property name="ElementShortName">pwm</obj_property>
+      <obj_property name="ObjectShortName">pwm</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/tx" type="logic">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/irq" type="logic">
+      <obj_property name="ElementShortName">irq</obj_property>
+      <obj_property name="ObjectShortName">irq</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/ack" type="logic">
+      <obj_property name="ElementShortName">ack</obj_property>
+      <obj_property name="ObjectShortName">ack</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/watchdog" type="array">
+      <obj_property name="ElementShortName">watchdog[9:0]</obj_property>
+      <obj_property name="ObjectShortName">watchdog[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d/flags" type="array">
+      <obj_property name="ElementShortName">flags[7:0]</obj_property>
+      <obj_property name="ObjectShortName">flags[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/safe" type="logic">
+      <obj_property name="ElementShortName">safe</obj_property>
+      <obj_property name="ObjectShortName">safe</obj_property>
+   </wvobject>
+</wave_config>

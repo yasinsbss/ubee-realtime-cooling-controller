@@ -1,0 +1,5 @@
+task,jobs,period,deadline,min_response,max_response,response_jitter,min_slack
+Safety,36,400,180,28,49,21,131
+Sensor,24,600,340,18,72,54,268
+Fan,12,1200,500,85,118,33,382
+UART,6,2400,800,740,760,20,40
